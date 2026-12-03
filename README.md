@@ -214,7 +214,6 @@ chatbot-bps-sulut/
 ├── tests/                    # Unit test, integrasi, dan benchmark
 ├── .env.example
 ├── requirements.txt
-└── LICENSE
 ```
 
 ## Pengujian
