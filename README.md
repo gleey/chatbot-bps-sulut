@@ -270,12 +270,6 @@ end-to-end. Uji integrasi dengan akun provider dilakukan terpisah.
 - Hari libur nasional belum dimodelkan. Target respons tiga detik dan integrasi
   provider live tetap membutuhkan pengukuran pada lingkungan tujuan.
 
-## Kontribusi
-
-Buat branch kerja, lakukan perubahan sesuai cakupan, lalu jalankan tes sebelum
-membuka pull request. Sertakan ringkasan perubahan dan hasil verifikasi. Laporkan
-bug atau usulan melalui [GitHub Issues](https://github.com/gleey/chatbot-bps-sulut/issues).
-
 ## Hak Cipta & Penggunaan
 
 Copyright © 2026 Graciano Paulus Tilaar. All Rights Reserved.
