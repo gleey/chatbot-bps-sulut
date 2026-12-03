@@ -276,6 +276,8 @@ Buat branch kerja, lakukan perubahan sesuai cakupan, lalu jalankan tes sebelum
 membuka pull request. Sertakan ringkasan perubahan dan hasil verifikasi. Laporkan
 bug atau usulan melalui [GitHub Issues](https://github.com/gleey/chatbot-bps-sulut/issues).
 
-## Lisensi
+## Hak Cipta & Penggunaan
 
-Proyek ini menggunakan [MIT License](LICENSE).
+Copyright © 2026 Graciano Paulus Tilaar. All Rights Reserved.
+
+Repositori ini dipublikasikan secara terbuka khusus untuk keperluan portofolio dan evaluasi akademik/magang. Tidak ada izin yang diberikan untuk menyalin, memodifikasi, mendistribusikan, atau men-deploy kode sumber maupun aplikasi ini, baik sebagian maupun seluruhnya, tanpa izin tertulis dari pemilik hak cipta.
